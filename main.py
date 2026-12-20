@@ -12,3 +12,8 @@ def health_check():
 def greet():
     name = "Render"
     return {"message": f"Hello, {name}!"}
+
+
+@app.get("/say")
+def say():
+    return {"message": "i said from render"}

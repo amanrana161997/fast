@@ -6,6 +6,7 @@ A minimal FastAPI service with 2 endpoints, configured for deployment on [Render
 
 - `GET /` — Health check / welcome message
 - `GET /greet` — Returns a greeting for a hardcoded name
+- `GET /say` — Returns `"i said from render"`
 
 Interactive docs are also available at `/docs`.
 
